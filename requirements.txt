@@ -1,0 +1,23 @@
+# ============================================
+# Intelligent Document Assistant - Dependencies
+# ============================================
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# HTTP Requests
+requests==2.31.0
+
+# HTML Parsing
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Document Generation
+python-docx==1.1.0
+
+# File Upload Handling (for FastAPI)
+python-multipart==0.0.6
+
+# CORS Support
+# (included in FastAPI, but explicitly listing for clarity)
